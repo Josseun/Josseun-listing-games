@@ -7,6 +7,14 @@
       href="/public/images/logo.png"
       type="image/x-icon"
     />
+    <script>
+      (function () {
+        const theme = localStorage.getItem("theme");
+        if (theme === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>game-listing-app</title>
   </head>
