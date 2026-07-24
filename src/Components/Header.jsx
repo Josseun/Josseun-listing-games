@@ -6,7 +6,7 @@ const Header = () => {
   const { handleToggleSwitch, isOpen } = DarkMode();
 
   return (
-    <div className="flex items-center p-3 bg-red-400 dark:bg-black">
+    <div className="flex items-center p-3 bg-slate-300 dark:bg-black">
       <img src={logo} alt="logo" width={60} height={60} />
       <div className="flex bg-slate-200 p-3 w-full items-center mx-5 rounded-full">
         <Icon className="size-6 text-slate-400" icon="lucide:search" />
