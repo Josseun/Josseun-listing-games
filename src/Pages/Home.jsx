@@ -1,21 +1,36 @@
 import { useEffect, useState } from "react";
 import GenreList from "../Components/GenreList";
-import GlobalApi from "../services/GlobalApi";
+// import GlobalApi from "../services/GlobalApi";
 import Banner from "../Components/Banner";
 import TrendingGames from "../Components/TrendingGames";
 
 const Home = () => {
   const [games, setGames] = useState([]);
 
-  const getAllGamesList = () => {
-    GlobalApi.getAllGames.then((res) => {
-      setGames(res.data.results);
-    });
-  };
+  // const getAllGamesList = () => {
+  //   GlobalApi.getAllGames.then((res) => {
+  //     setGames(res.data.results);
+  //   });
+  // };
+
+  // useEffect(() => {
+  //   getAllGamesList();
+  // }, []);
 
   useEffect(() => {
+    const getAllGamesList = async () => {
+      try {
+        const res = await fetch("/data/games.json");
+        const data = await res.json();
+
+        setGames(data.data[2].results);
+      } catch (error) {
+        console.error("RAWG API failed:", error);
+      }
+    };
+
     getAllGamesList();
-  }, []);
+  });
 
   return (
     <div className="grid grid-cols-4 px-5">

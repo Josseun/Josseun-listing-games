@@ -1,5 +1,5 @@
 import { Icon } from "@iconify/react";
-import logo from "/images/logo1.png";
+import logo from "/images/logo.png";
 import DarkMode from "../utils/DarkMode";
 
 const Header = () => {

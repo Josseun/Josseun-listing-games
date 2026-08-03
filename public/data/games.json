@@ -1,4 +1,5 @@
-[
+{
+"data":[
   {
     "count": 900378,
     "next": "https://api.rawg.io/api/games?key=5a0c413ad0a94236b076ff4fea44c36d&page=2",
@@ -9940,7 +9941,7 @@
     },
     "nofollow_collections": ["stores"]
   },
-  {
+   {
     "count": 900378,
     "next": "https://api.rawg.io/api/games?key=5a0c413ad0a94236b076ff4fea44c36d&page=3",
     "previous": "https://api.rawg.io/api/games?key=5a0c413ad0a94236b076ff4fea44c36d",
@@ -103514,3 +103515,5 @@
   ]
 }
 ]
+}
+

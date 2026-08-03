@@ -3,6 +3,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
+  --color-primary: #76a8f75e;
   --font-Outfit: "Outfit", sans-serif;
 }
 

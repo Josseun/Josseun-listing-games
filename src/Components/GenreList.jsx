@@ -1,17 +1,32 @@
 import { useEffect, useState } from "react";
-import GlobalApi from "../services/GlobalApi";
+// import GlobalApi from "../services/GlobalApi";
 
 const GenreList = () => {
   const [genresList, setGenresList] = useState([]);
   const [isActive, setIsActive] = useState(0);
 
-  const getGenreList = () => {
-    GlobalApi.getGenreList.then((res) => {
-      setGenresList(res.data.results);
-    });
-  };
+  // const getGenreList = () => {
+  //   GlobalApi.getGenreList.then((res) => {
+  //     setGenresList(res.data.results);
+  //   });
+  // };
+
+  // useEffect(() => {
+  //   getGenreList();
+  // }, []);
 
   useEffect(() => {
+    async function getGenreList() {
+      try {
+        const res = await fetch("/data/genres.json");
+
+        const data = await res.json();
+        setGenresList(data.results);
+      } catch (error) {
+        console.error("RAWG API failed:", error);
+      }
+    }
+
     getGenreList();
   }, []);
 
