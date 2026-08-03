@@ -10,7 +10,10 @@ const axiosCreate = axios.create({
 
 // Endpoint
 const getGenreList = axiosCreate.get(`/genres?key=${key}`);
+const getAllGames = axiosCreate.get(`/games?key=${key}`);
 
 export default {
   getGenreList,
+  getAllGames,
 };
+
